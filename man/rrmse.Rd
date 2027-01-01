@@ -16,3 +16,7 @@ rrmse(sim, obs, na.rm = TRUE, ...)
 \description{
 Outputs relative root mean square error (modified from hydroGOF's RMSE function)
 }
+\details{
+With na.rm = TRUE, both the residual term and the normalization use
+the same complete observation-simulation pairs.
+}
